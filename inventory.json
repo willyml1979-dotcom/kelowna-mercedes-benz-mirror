@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Mercedes Benz",
-  "generated_at": "2026-12-10T00:56:15",
+  "generated_at": "2026-12-10T01:12:50",
   "vehicle_count": 72,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -378,17 +378,6 @@
     },
     {
       "name": "New 2026 Mercedes-Benz CLA 250 4MATIC Coupein Kelowna",
-      "vin": "W1K5J4HB2TN607546",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/c604f8b62dd7.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "CLA",
-      "condition": "new",
-      "price": 58999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mercedes-Benz CLA 250 4MATIC Coupein Kelowna",
       "vin": "W1K5J4HB6TN608442",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/cef40cfe1a7d.html",
       "year": 2026,
@@ -399,14 +388,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mercedes-Benz GLA 250 4MATIC SUVin Kelowna",
-      "vin": "W1N4N4HB2TJ891545",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/464cbec0dda7.html",
+      "name": "New 2026 Mercedes-Benz C 300 4MATIC Sedanin Kelowna",
+      "vin": "W1KAF4HB2TR342524",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/25c1c2cc5ac7.html",
       "year": 2026,
       "make": "Mercedes-Benz",
-      "model": "GLA",
+      "model": "C 300 4MATIC Sedanin Kelowna",
       "condition": "new",
-      "price": 62950.0,
+      "price": 73999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mercedes-Benz C 300 4MATIC Sedanin Kelowna",
+      "vin": "W1KAF4HBXTR355408",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/e4a7fbc9b7c6.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "C 300 4MATIC Sedanin Kelowna",
+      "condition": "new",
+      "price": 74999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mercedes-Benz C 300 4MATIC Sedanin Kelowna",
+      "vin": "W1KAF4HB9TR325784",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/75344d9e26ce.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "C 300 4MATIC Sedanin Kelowna",
+      "condition": "new",
+      "price": 73999.0,
       "price_currency": "CAD"
     },
     {
@@ -429,17 +440,6 @@
       "model": "GLA",
       "condition": "new",
       "price": 63750.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mercedes-Benz GLA 250 4MATIC SUVin Kelowna",
-      "vin": "W1N4N4HB4TJ871328",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/ff700a59c6fe.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLA",
-      "condition": "new",
-      "price": 64350.0,
       "price_currency": "CAD"
     },
     {
@@ -564,28 +564,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mercedes-Benz GLA 250 4MATIC SUVin Kelowna",
-      "vin": "W1N4N4HB1TJ913549",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/aedd61791cbb.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLA",
-      "condition": "new",
-      "price": 60350.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
-      "vin": "W1N4M4HB0TW480165",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/4bd7ce803c40.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLB",
-      "condition": "new",
-      "price": 69150.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
       "vin": "W1N4M4HB2TW491507",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/de1c47a6416c.html",
@@ -685,17 +663,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mercedes-Benz GLC 300 4MATIC SUVin Kelowna",
-      "vin": "W1NKM4HB0TF555969",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/42a1643f26cd.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "new",
-      "price": 65999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Mercedes-Benz Sprinter Crew Van 2500 Standard Roof I4 Diesel 144\"in Kelowna",
       "vin": "W1Y4KBHY4TP923445",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/d3ff89a655c5.html",
@@ -718,7 +685,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mercedes-Benz Sprinter Cargo Van 2500 High Roof I4 Diesel 170\"in Kelowna",
+      "name": "New 2026 Mercedes-Benz Sprinter Cargo Van 2500 Standard Roof I4 Diesel 144\"in Kelowna",
       "vin": "W1Y4KBHY1TP924388",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/99ff0b1540fe.html",
       "year": 2026,
@@ -726,6 +693,17 @@
       "model": "Sprinter",
       "condition": "new",
       "price": 70995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mercedes-Benz Sprinter Cargo Van 2500 Standard Roof I4 Diesel 144\"in Kelowna",
+      "vin": "W1Y4KBHY7TP952101",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/cf5fa8dbe2a9.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "condition": "new",
+      "price": 72995.0,
       "price_currency": "CAD"
     },
     {
@@ -759,6 +737,28 @@
       "model": "CLA",
       "condition": "new",
       "price": 67150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz CLA 250+ Electric RWDin Kelowna",
+      "vin": "W1KFJ1DB9VJ091401",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/cb77850b6294.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "condition": "new",
+      "price": 60350.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz C 300 4MATIC Sedanin Kelowna",
+      "vin": "W1KAF4HB5VR374046",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/new/3c19562957d0.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "C 300 4MATIC Sedanin Kelowna",
+      "condition": "new",
+      "price": 73700.0,
       "price_currency": "CAD"
     }
   ]
