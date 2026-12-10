@@ -1,16 +1,24 @@
 {
   "dealership": "Kelowna Mercedes Benz",
-  "generated_at": "2026-11-18T14:32:48",
-  "vehicle_count": 67,
+  "generated_at": "2026-12-10T00:56:15",
+  "vehicle_count": 72,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
       "name": "BMW Z4 2008 for salein Kelowna",
-      "vin": "4USBU53508LX85626",
+      "vin": "5UMDU93528LM08653",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/133bdccc755c.html",
       "condition": "used",
-      "price": 25995.0,
+      "price": 45300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota RAV4 2018 for salein Kelowna",
+      "vin": "2T3BFREV3JW776085",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/07cdd316ff62.html",
+      "condition": "used",
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -18,7 +26,7 @@
       "vin": "WA1WAAF79KD048099",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/116c6c02781a.html",
       "condition": "used",
-      "price": 31995.0,
+      "price": 31300.0,
       "price_currency": "CAD"
     },
     {
@@ -26,64 +34,71 @@
       "vin": "1GYKNGRS7KZ185678",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/12f135b67493.html",
       "condition": "used",
-      "price": 24900.0,
+      "price": 24200.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Bronco 2023 for salein Kelowna",
-      "vin": "1FMEE5DP1PLB09227",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/a255eaac07ab.html",
+      "name": "Porsche Macan 2020 for salein Kelowna",
+      "vin": "WP1AB2A58LLB34325",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/87eb87ffdb02.html",
       "condition": "used",
-      "price": 57700.0,
+      "price": 38995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Wrangler 4xe 2024 for salein Kelowna",
-      "vin": "1C4RJXP60RW116784",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/9b9674008ddc.html",
+      "name": "Lexus NX 350 2022 for salein Kelowna",
+      "vin": "2T2GGCEZ7NC005465",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/7c1462e1707a.html",
       "condition": "used",
-      "price": 45200.0,
+      "price": 42200.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf R 2026 for salein Kelowna",
-      "vin": "WVWKF7CD4TW167669",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/c6589ea46a29.html",
+      "name": "Lincoln Aviator 2022 for salein Kelowna",
+      "vin": "5LM5J7XC7NGL11007",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/6d5e0152c810.html",
       "condition": "used",
-      "price": 51800.0,
+      "price": 38300.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2008 BMW Z4 Coupein Kelowna",
-      "vin": "5UMDU93528LM08653",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/8aa32850e909.html",
-      "year": 2008,
-      "make": "BMW",
-      "model": "Z4 Coupein Kelowna",
+      "name": "Jeep Wrangler 2023 for salein Kelowna",
+      "vin": "1C4HJXEG2PW657307",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/acdd999bd7fd.html",
       "condition": "used",
-      "price": 47800.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2008 BMW Z4 3.0siin Kelowna",
-      "vin": "4USBU53508LX85626",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/3e5a1538cb99.html",
-      "year": 2008,
-      "make": "BMW",
-      "model": "Z4 3.0siin Kelowna",
+      "name": "Hyundai Palisade 2024 for salein Kelowna",
+      "vin": "KM8R5DGE6RU788866",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/f8c9eadae188.html",
       "condition": "used",
-      "price": 25995.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2013 Mercedes-Benz SL 63 AMGin Kelowna",
-      "vin": "WDDJK7EA2DF005458",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/09f798c4d2ed.html",
-      "year": 2013,
-      "make": "Mercedes-Benz",
-      "model": "SL 63 AMGin Kelowna",
+      "name": "Volkswagen Tiguan 2024 for salein Kelowna",
+      "vin": "3VV4B7AX8RM127736",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/e38a11e96c9b.html",
       "condition": "used",
-      "price": 56995.0,
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus NX 450h+ 2025 for salein Kelowna",
+      "vin": "JTJHKCFZ5S2050563",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/1840c2ab735a.html",
+      "condition": "used",
+      "price": 72995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW X1 2026 for salein Kelowna",
+      "vin": "WBX73EF06T5604575",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/9565e5e3e55b.html",
+      "condition": "used",
+      "price": 46995.0,
       "price_currency": "CAD"
     },
     {
@@ -94,62 +109,40 @@
       "make": "Mercedes-Benz",
       "model": "GLE",
       "condition": "used",
-      "price": 23800.0,
+      "price": 23300.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Audi Q7 Technikin Kelowna",
-      "vin": "WA1WAAF79KD048099",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/7ed7a9b8af07.html",
-      "year": 2019,
-      "make": "Audi",
-      "model": "Q7",
-      "condition": "used",
-      "price": 31995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Cadillac XT5 Platinumin Kelowna",
-      "vin": "1GYKNGRS7KZ185678",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/1546c53c1b7f.html",
-      "year": 2019,
-      "make": "Cadillac",
-      "model": "XT5",
-      "condition": "used",
-      "price": 24900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Mercedes-Benz AMG C 43 4MATIC Sedanin Kelowna",
-      "vin": "55SWF6EB5KU320620",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/ac68d4a7ec8b.html",
-      "year": 2019,
+      "name": "2018 Mercedes-Benz C 300 4MATIC Sedanin Kelowna",
+      "vin": "55SWF4KB3JU271134",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/15452ba742ad.html",
+      "year": 2018,
       "make": "Mercedes-Benz",
-      "model": "AMG C 43 4MATIC Sedanin Kelowna",
+      "model": "C 300 4MATIC Sedanin Kelowna",
       "condition": "used",
-      "price": 38900.0,
+      "price": 26600.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Mercedes-Benz AMG G 63 4MATIC SUVin Kelowna",
-      "vin": "WDCYC7HJ8KX302429",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/d3a3bd02485b.html",
-      "year": 2019,
-      "make": "Mercedes-Benz",
-      "model": "AMG G 63 4MATIC SUVin Kelowna",
-      "condition": "used",
-      "price": 159400.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Mercedes-Benz AMG GT R Coupein Kelowna",
-      "vin": "WDDYJ7KA0LA028173",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/c4be031d1f9b.html",
+      "name": "2020 Mercedes-Benz AMG E 53 4MATIC+ Sedanin Kelowna",
+      "vin": "W1KZF6BB1LA819272",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/7aec0ef63629.html",
       "year": 2020,
       "make": "Mercedes-Benz",
-      "model": "AMG GT R Coupein Kelowna",
+      "model": "AMG E 53 4MATIC+ Sedanin Kelowna",
       "condition": "used",
-      "price": 258700.0,
+      "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
+      "vin": "W1N4M4HB9LW025007",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/6d7a400102f7.html",
+      "year": 2020,
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "condition": "used",
+      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -160,73 +153,40 @@
       "make": "Mercedes-Benz",
       "model": "GLS",
       "condition": "used",
-      "price": 54900.0,
+      "price": 53900.0,
       "price_currency": "CAD"
     },
     {
       "name": "2021 Mercedes-Benz GLE 450 4MATIC SUVin Kelowna",
       "vin": "4JGFB5KB3MA417205",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/67afd88eb8fe.html",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/85c398b8a5a1.html",
       "year": 2021,
       "make": "Mercedes-Benz",
       "model": "GLE",
       "condition": "used",
-      "price": 51900.0,
+      "price": 48900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mercedes-Benz C 300 4MATIC Coupein Kelowna",
-      "vin": "W1KWJ8EB7NG111391",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/f2cc5fc989b8.html",
+      "name": "2022 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
+      "vin": "W1N4M4HB0NW242058",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/6fc870ff055d.html",
       "year": 2022,
       "make": "Mercedes-Benz",
-      "model": "C 300 4MATIC Coupein Kelowna",
+      "model": "GLB",
       "condition": "used",
-      "price": 41400.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mercedes-Benz AMG GLB 35 4MATIC SUVin Kelowna",
-      "vin": "W1N4M5BB2NW193864",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/496af543f33b.html",
+      "name": "2022 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
+      "vin": "W1N4M4HBXNW208354",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/6a3fb828720c.html",
       "year": 2022,
       "make": "Mercedes-Benz",
-      "model": "AMG GLB 35 4MATIC SUVin Kelowna",
+      "model": "GLB",
       "condition": "used",
-      "price": 41900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mercedes-Benz GLC 300 4MATIC SUVin Kelowna",
-      "vin": "W1N0G8EB7NV383572",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/c267d3c748b2.html",
-      "year": 2022,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "used",
-      "price": 34900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mercedes-Benz GLC 300 4MATIC SUVin Kelowna",
-      "vin": "W1N0G8EB4NV393069",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/1fd98c50e2cc.html",
-      "year": 2022,
-      "make": "Mercedes-Benz",
-      "model": "GLC",
-      "condition": "used",
-      "price": 39995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mercedes-Benz AMG GLC 43 4MATIC Coupein Kelowna",
-      "vin": "W1N0J6EB6NG035627",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/e65065a488ba.html",
-      "year": 2022,
-      "make": "Mercedes-Benz",
-      "model": "AMG GLC 43 4MATIC Coupein Kelowna",
-      "condition": "used",
-      "price": 49700.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
@@ -237,7 +197,18 @@
       "make": "Mercedes-Benz",
       "model": "GLE",
       "condition": "used",
-      "price": 55900.0,
+      "price": 55500.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mercedes-Benz GLC 300 4MATIC Coupein Kelowna",
+      "vin": "W1N0J8EB3PG129656",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/0e5435790142.html",
+      "year": 2023,
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "condition": "used",
+      "price": 51995.0,
       "price_currency": "CAD"
     },
     {
@@ -248,29 +219,84 @@
       "make": "Mercedes-Benz",
       "model": "GLS",
       "condition": "used",
-      "price": 78700.0,
+      "price": 77700.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Wrangler 4xe Saharain Kelowna",
-      "vin": "1C4RJXP60RW116784",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/4ce143d05268.html",
+      "name": "2024 Mercedes-Benz GLE 450 4MATIC SUVin Kelowna",
+      "vin": "4JGFB5KB3RB153405",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/0a2d3cf3bb07.html",
       "year": 2024,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "make": "Mercedes-Benz",
+      "model": "GLE",
       "condition": "used",
-      "price": 45200.0,
+      "price": 75995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mercedes-Benz CLA 250 4MATIC Coupein Kelowna",
-      "vin": "W1K5J4HB5SN529696",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/f53445840a50.html",
+      "name": "2025 Mercedes-Benz AMG E 53 E 4MATIC+ Sedanin Kelowna",
+      "vin": "W1KLF6DB8SA139998",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/cedf79bae30e.html",
       "year": 2025,
       "make": "Mercedes-Benz",
-      "model": "CLA",
+      "model": "AMG E 53 E 4MATIC+ Sedanin Kelowna",
       "condition": "used",
-      "price": 45500.0,
+      "price": 115300.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz GLC 350e 4MATIC SUVin Kelowna",
+      "vin": "W1NKM5GB8SF336103",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/14164cf19903.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "GLC",
+      "condition": "used",
+      "price": 66995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz GLE 450 4MATIC SUVin Kelowna",
+      "vin": "4JGFB5KB5SB402860",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/a35f2e80c10b.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "condition": "used",
+      "price": 89995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz GLE 450 4MATIC SUVin Kelowna",
+      "vin": "4JGFB5KB4SB348225",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/77c5dd4e37c3.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "GLE",
+      "condition": "used",
+      "price": 86995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz Sprinter Passenger Van 2500 High Roof I4 Diesel 144\"in Kelowna",
+      "vin": "W1Z4KFHY7SP840450",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/a3419baa1dba.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "condition": "used",
+      "price": 74400.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz Sprinter Passenger Van 2500 High Roof I4 Diesel 144\"in Kelowna",
+      "vin": "W1Z4KFHY2SP839979",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/fe14468e8390.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "condition": "used",
+      "price": 74995.0,
       "price_currency": "CAD"
     },
     {
@@ -281,7 +307,7 @@
       "make": "Mercedes-Benz",
       "model": "AMG GLC 43 4MATIC+ SUVin Kelowna",
       "condition": "used",
-      "price": 89300.0,
+      "price": 88900.0,
       "price_currency": "CAD"
     },
     {
@@ -292,7 +318,7 @@
       "make": "Mercedes-Benz",
       "model": "AMG GLC 43 4MATIC+ SUVin Kelowna",
       "condition": "used",
-      "price": 86600.0,
+      "price": 85900.0,
       "price_currency": "CAD"
     },
     {
@@ -303,7 +329,7 @@
       "make": "Mercedes-Benz",
       "model": "AMG GLE 53 4MATIC+ SUVin Kelowna",
       "condition": "used",
-      "price": 118200.0,
+      "price": 117700.0,
       "price_currency": "CAD"
     },
     {
@@ -325,7 +351,18 @@
       "make": "Mercedes-Benz",
       "model": "C 300 4MATIC Sedanin Kelowna",
       "condition": "used",
-      "price": 58900.0,
+      "price": 58200.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Mercedes-Benz GLB 250 4MATIC SUVin Kelowna",
+      "vin": "W1N4M4HB6TW453486",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/e3a3f4117721.html",
+      "year": 2026,
+      "make": "Mercedes-Benz",
+      "model": "GLB",
+      "condition": "used",
+      "price": 56600.0,
       "price_currency": "CAD"
     },
     {
