@@ -1,6 +1,6 @@
 # Kelowna Mercedes-Benz
 
- dealership in Kelowna. AI-readable inventory mirror, about 72 vehicles.
+ dealership in Kelowna. AI-readable inventory mirror, about 71 vehicles.
 
 - Official website: https://www.mercedes-benz-kelowna.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/

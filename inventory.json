@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Mercedes Benz",
-  "generated_at": "2026-12-10T01:12:50",
-  "vehicle_count": 72,
+  "generated_at": "2026-12-10T23:59:51",
+  "vehicle_count": 71,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -99,6 +99,17 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/9565e5e3e55b.html",
       "condition": "used",
       "price": 46995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2014 Mercedes-Benz E 550 4MATIC Sedanin Kelowna",
+      "vin": "WDDHF9BB8EB082484",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/664d99f4396b.html",
+      "year": 2014,
+      "make": "Mercedes-Benz",
+      "model": "E 550 4MATIC Sedanin Kelowna",
+      "condition": "used",
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
@@ -234,17 +245,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mercedes-Benz AMG E 53 E 4MATIC+ Sedanin Kelowna",
-      "vin": "W1KLF6DB8SA139998",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/cedf79bae30e.html",
-      "year": 2025,
-      "make": "Mercedes-Benz",
-      "model": "AMG E 53 E 4MATIC+ Sedanin Kelowna",
-      "condition": "used",
-      "price": 115300.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mercedes-Benz GLC 350e 4MATIC SUVin Kelowna",
       "vin": "W1NKM5GB8SF336103",
       "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/14164cf19903.html",
@@ -319,17 +319,6 @@
       "model": "AMG GLC 43 4MATIC+ SUVin Kelowna",
       "condition": "used",
       "price": 85900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mercedes-Benz AMG GLE 53 4MATIC+ SUVin Kelowna",
-      "vin": "4JGFB6BB2TB692790",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-mercedes-benz-mirror/used/86d66e2add1d.html",
-      "year": 2026,
-      "make": "Mercedes-Benz",
-      "model": "AMG GLE 53 4MATIC+ SUVin Kelowna",
-      "condition": "used",
-      "price": 117700.0,
       "price_currency": "CAD"
     },
     {
